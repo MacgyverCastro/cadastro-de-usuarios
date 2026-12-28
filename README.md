@@ -28,3 +28,4 @@ Próximos passos
 • Melhorar as validações de entrada (e-mail, formato e campos duplicados)
 • Adicionar testes automatizados
 • Evoluir a persistência de dados e a segurança das informações.
+
